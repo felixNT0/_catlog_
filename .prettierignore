@@ -1,0 +1,40 @@
+# Dependencies
+node_modules
+yarn.lock
+package-lock.json
+
+# Build outputs
+build
+dist
+*.log
+
+# Native builds
+android
+ios
+*.jks
+
+# Generated files
+coverage
+.nyc_output
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Metro
+.metro
+
+# Testing
+coverage
+
+# Misc
+*.pem
+*.p12
+Gemfile.lock
+vendor
